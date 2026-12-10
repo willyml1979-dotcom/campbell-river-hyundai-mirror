@@ -1,6 +1,6 @@
 {
   "dealership": "Campbell River Hyundai",
-  "generated_at": "2026-12-10T13:26:14",
+  "generated_at": "2026-12-10T13:42:52",
   "vehicle_count": 105,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -403,17 +403,6 @@
     },
     {
       "name": "2026 Hyundai Elantra Preferred",
-      "vin": "KMHLM4DG1TU143385",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/96a64bdd489f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 26949.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred",
       "vin": "KMHLM4DG2TU101954",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/6abd73e4685a.html",
       "year": 2026,
@@ -435,14 +424,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra N-Line Ultimate",
-      "vin": "KMHLR4DF7TU308137",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/3c5bf9effd2d.html",
+      "name": "2026 Hyundai Elantra Luxury",
+      "vin": "KMHLN4DG7TU326044",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/e1f0e1193b9e.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 34648.0,
+      "price": 31898.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Elantra Preferred",
+      "vin": "KMHLM4DG4TU324870",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/6649f6201a2f.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "new",
+      "price": 29898.0,
       "price_currency": "CAD"
     },
     {
@@ -611,17 +611,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
-      "vin": "KM8P5DG1XTU158750",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/ec3ff057c8d7.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 58999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Sonata Hybrid Preferred-Trend",
       "vin": "KMHL34JJ4TA188910",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/339f1503ef42.html",
@@ -630,17 +619,6 @@
       "model": "Sonata Hybrid",
       "condition": "new",
       "price": 40048.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCDD1XTU452620",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/27ea65781ccb.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50099.0,
       "price_currency": "CAD"
     },
     {
@@ -710,17 +688,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCDD12TU540609",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/abd54d3e11c9.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50148.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Preferred",
       "vin": "3KMJCCDE6TE034326",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/76c7a0472005.html",
@@ -733,30 +700,8 @@
     },
     {
       "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JCCDE9TU492782",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/a47993d9695d.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 41898.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
       "vin": "KM8JCCDE5TU494707",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/518668dec810.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 41898.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JCCDE9TU492992",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/3624cbf78df0.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
@@ -798,17 +743,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Venue Preferred",
-      "vin": "KMHRC8A31TU505138",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/54e85665fd69.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 26798.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Venue Essential",
       "vin": "KMHRB8A39TU504578",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/679f7ebdb110.html",
@@ -831,36 +765,25 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai IONIQ 5 Trend",
+      "vin": "KM8KNDDC5VU435324",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/ca231eefc35f.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 62298.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai IONIQ 5 Ultimate",
-      "vin": "KM8KRDDC2VU428335",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/bc5819f8cbea.html",
+      "vin": "KM8KRDDCXVU435341",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/f42af841a015.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "IONIQ 5",
       "condition": "new",
       "price": 66298.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai IONIQ 5 Ultimate",
-      "vin": "KM8KRDDC5VU428748",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/ae06ef3bd2a6.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "IONIQ 5",
-      "condition": "new",
-      "price": 66298.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Kona Electric Preferred",
-      "vin": "KM8HC3A6XVU050365",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/82a16ee309a5.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "new",
-      "price": 46698.0,
       "price_currency": "CAD"
     },
     {
@@ -1095,6 +1018,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA8VU164872",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/95b478ac2ca4.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 65248.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA7VU166502",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/e784e2e488fe.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 64748.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA2VU166553",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/c3d25f90fa04.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 64748.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Ultimate Calligraphy",
+      "vin": "KM8RMES22VU159640",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/28ea1ec1abea.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "condition": "new",
+      "price": 66298.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai Santa Fe Hybrid Luxury",
       "vin": "KM8P3DG11VU219539",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/a70cfe7de783.html",
@@ -1158,6 +1125,39 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 52398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Luxury",
+      "vin": "KM8P3DG17VU231940",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/9e0244db6ecc.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 57048.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Preferred",
+      "vin": "KM8P3DG11VU236017",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/24dd64f05231.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 52398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Venue Preferred",
+      "vin": "KMHRC8A35VU511785",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/new/f49013779075.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 28048.0,
       "price_currency": "CAD"
     }
   ]
