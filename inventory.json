@@ -1,10 +1,21 @@
 {
   "dealership": "Campbell River Hyundai",
-  "generated_at": "2026-11-18T20:07:32",
-  "vehicle_count": 107,
+  "generated_at": "2026-12-10T13:26:14",
+  "vehicle_count": 105,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "2008 Dodge Dakota SXT (SOLD AS IS)",
+      "vin": "1D7HE38K98S590605",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/001f5eceb161.html",
+      "year": 2008,
+      "make": "Dodge",
+      "model": "Dakota SXT (SOLD AS IS)",
+      "condition": "used",
+      "price": 8999.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "2016 Honda CR-V Touring",
       "vin": "5J6RM4H97GL806636",
@@ -17,6 +28,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Honda Odyssey EX-L",
+      "vin": "5FNRL5H66GB509171",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/b5eb257ecb81.html",
+      "year": 2016,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 20987.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2016 Hyundai Tucson Premium",
       "vin": "KM8J3CA28GU098223",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/57d38613fbd0.html",
@@ -24,18 +46,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 11148.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Infiniti QX60 ",
-      "vin": "5N1DL0MM0HC523918",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/edef0f950d9a.html",
-      "year": 2017,
-      "make": "Infiniti",
-      "model": "QX60",
-      "condition": "used",
-      "price": 16871.0,
+      "price": 10987.0,
       "price_currency": "CAD"
     },
     {
@@ -46,18 +57,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 22998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Hyundai Santa Fe XL Ultimate",
-      "vin": "KM8SNDHFXJU282051",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/1d1bd379e7bf.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 15998.0,
+      "price": 24989.0,
       "price_currency": "CAD"
     },
     {
@@ -68,7 +68,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 15398.0,
+      "price": 14987.0,
       "price_currency": "CAD"
     },
     {
@@ -149,17 +149,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Hyundai Santa Fe Preferred",
-      "vin": "5NMS3CAD0LH282695",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/7ce0b4380296.html",
-      "year": 2020,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 16383.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Ford Escape SE",
       "vin": "1FMCU9G67MUA72856",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/d601ee144bb3.html",
@@ -179,6 +168,17 @@
       "model": "Explorer",
       "condition": "used",
       "price": 35314.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Kona Electric Preferred",
+      "vin": "KM8K23AG9MU133057",
+      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/af3ed7c870b4.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "used",
+      "price": 23518.0,
       "price_currency": "CAD"
     },
     {
@@ -222,7 +222,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "used",
-      "price": 76998.0,
+      "price": 74986.0,
       "price_currency": "CAD"
     },
     {
@@ -244,18 +244,7 @@
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 32030.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Elantra Hybrid Luxury",
-      "vin": "KMHLN4AJ0PU071842",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/cf3a010d0742.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Elantra Hybrid",
-      "condition": "used",
-      "price": 26321.0,
+      "price": 30973.0,
       "price_currency": "CAD"
     },
     {
@@ -288,7 +277,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 29598.0,
+      "price": 29899.0,
       "price_currency": "CAD"
     },
     {
@@ -322,17 +311,6 @@
       "model": "Trailblazer",
       "condition": "used",
       "price": 20496.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford Edge SEL AWD",
-      "vin": "2FMPK4J95RBA97457",
-      "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/3e37f4fd2a38.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Edge",
-      "condition": "used",
-      "price": 26043.0,
       "price_currency": "CAD"
     },
     {
@@ -398,18 +376,18 @@
       "make": "Hyundai",
       "model": "Tucson Plug-In Hybrid",
       "condition": "used",
-      "price": 46627.0,
+      "price": 48542.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Prius Plug-In Hybrid ",
+      "name": "2025 Toyota Prius Plug-In Hybrid XSE Premium",
       "vin": "JTDACACU3S3052627",
       "url": "https://willyml1979-dotcom.github.io/campbell-river-hyundai-mirror/used/8a8f605dde23.html",
       "year": 2025,
       "make": "Toyota",
-      "model": "Prius Plug-In Hybrid",
+      "model": "Prius Prime",
       "condition": "used",
-      "price": 42298.0,
+      "price": 41750.0,
       "price_currency": "CAD"
     },
     {
